@@ -1,47 +1,68 @@
 # Sanath Chinthamalla — Portfolio
 
-A simple, scroll-animated personal portfolio built with Next.js and GSAP.
+A modern, responsive personal portfolio built with Next.js and GSAP, showcasing my projects, technical skills, education, certifications, and development experience.
 
-## Design concept
+## 🌐 Live Demo
 
-The site is built around a single visual metaphor drawn from Sanath's own work:
-an ERP/CRM "workflow pipeline". A vertical line runs down the page connecting
-each section as a numbered **stage**, with status nodes that light up amber
-(active) or teal (done) as you scroll — mirroring the work-order status
-tracking in the Fundsroom and FlowOps projects themselves.
+**Portfolio:** https://sanath-dev.vercel.app
 
-## Stack
+## ✨ Features
 
-- Next.js 16 (App Router, TypeScript)
-- GSAP + ScrollTrigger for scroll-based reveals and the pipeline fill
-- Plain CSS (design tokens in `app/globals.css`) — no UI framework
-- Fonts: Space Grotesk (display), IBM Plex Sans (body), IBM Plex Mono (labels/tags)
+- Responsive design for desktop and mobile
+- Scroll-based animations powered by GSAP and ScrollTrigger
+- Custom workflow-pipeline inspired UI
+- Projects section with technology stacks and links
+- Skills and education sections
+- Certifications showcase
+- Contact section with LinkedIn and GitHub links
+- Centralized portfolio content management
 
-## Editing your content
+## 🎨 Design Concept
 
-All real content lives in one file: **`content/data.ts`**
+The portfolio is built around a visual metaphor inspired by ERP/CRM workflow pipelines.
 
-- `profile` — name, tagline, summary, email, LinkedIn, GitHub
-- `skills` — the tag list shown in the Stack section
-- `education` — degree, school, period
-- `projects` — add/edit project entries here (id, status, name, description, stack, link)
+A vertical line runs through the page, connecting each section as a numbered stage. Status nodes change as the user scrolls through the page, creating an interactive workflow-like experience.
 
-Edit that file and every section on the page updates automatically.
+This concept is inspired by the ERP/CRM projects I have worked on, including FlowOps and Fundsroom.
 
-## Running it
+## 🛠️ Tech Stack
 
-```bash
-npm install
-npm run dev      # http://localhost:3000
-npm run build    # production build
-npm run start    # serve the production build
-```
+- **Next.js 16** — App Router
+- **TypeScript** — Type-safe development
+- **GSAP** — Animations
+- **GSAP ScrollTrigger** — Scroll-based interactions
+- **CSS** — Custom styling and design tokens
+- **Space Grotesk** — Display typography
+- **IBM Plex Sans** — Body typography
+- **IBM Plex Mono** — Labels and tags
 
-## Structure
+## 📸 Preview
 
-```
-app/            layout.tsx (fonts + metadata), page.tsx (assembles sections), globals.css (all styling)
-components/     Nav, Hero, Pipeline (the scroll spine), Section (stage wrapper),
-                About, Skills, Education, Projects, Contact
-content/        data.ts — all real content, edit here
-```
+Visit the live portfolio to explore the complete design and animations:
+
+**https://sanath-dev.vercel.app**
+
+## 📁 Project Structure
+
+```text
+app/
+├── layout.tsx
+├── page.tsx
+└── globals.css
+
+components/
+├── Nav.tsx
+├── Hero.tsx
+├── Pipeline.tsx
+├── Section.tsx
+├── About.tsx
+├── Skills.tsx
+├── Education.tsx
+├── Projects.tsx
+└── Contact.tsx
+
+content/
+└── data.ts
+
+public/
+└── sanath.jpg
